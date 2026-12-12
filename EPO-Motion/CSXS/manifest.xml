@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="7.0" ExtensionBundleId="io.epoplayz.motion" ExtensionBundleVersion="0.1.0" ExtensionBundleName="EPO Motion Tools">
+ <ExtensionList><Extension Id="io.epoplayz.motion.panel" Version="0.1.0"/></ExtensionList>
+ <ExecutionEnvironment><HostList><Host Name="AEFT" Version="[22.0,99.9]"/></HostList><LocaleList><Locale Code="All"/></LocaleList><RequiredRuntimeList><RequiredRuntime Name="CSXS" Version="11.0"/></RequiredRuntimeList></ExecutionEnvironment>
+ <DispatchInfoList><Extension Id="io.epoplayz.motion.panel"><DispatchInfo><Resources><MainPath>./client/index.html</MainPath><ScriptPath>./host/main.jsx</ScriptPath></Resources><Lifecycle><AutoVisible>true</AutoVisible></Lifecycle><UI><Type>Panel</Type><Menu>EPO Motion Tools</Menu><Geometry><Size><Width>350</Width><Height>650</Height></Size><MinSize><Width>280</Width><Height>350</Height></MinSize></Geometry></UI></DispatchInfo></Extension></DispatchInfoList>
+</ExtensionManifest>
